@@ -78,6 +78,7 @@
         <length>10</length>
       </stringQualifiers>
     </type>
+    <mask>+7 (999) 999 99 99</mask>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
