@@ -38,6 +38,9 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <roles>Role.АдминистраторСистемы</roles>
+  <roles>Role.АудторИБ</roles>
+  <roles>Role.СпециалистИБ</roles>
   <catalogs>Catalog.ГосОрганы</catalogs>
   <catalogs>Catalog.ИздателиЭП</catalogs>
   <catalogs>Catalog.МЧД</catalogs>

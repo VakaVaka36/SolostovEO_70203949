@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e11ca16-9bfb-4113-81df-cedb0df065a1">
+  <name>СпециалистИБ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Специалист ИБ</value>
+  </synonym>
+</mdclass:Role>
