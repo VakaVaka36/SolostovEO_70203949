@@ -39,6 +39,7 @@
     <languageCode>ru</languageCode>
   </languages>
   <catalogs>Catalog.ГосОрганы</catalogs>
+  <catalogs>Catalog.ИздателиЭП</catalogs>
   <catalogs>Catalog.МЧД</catalogs>
   <catalogs>Catalog.Организация</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>

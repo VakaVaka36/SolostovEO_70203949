@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1a8f932d-25d4-4657-a16a-9165d987f83d">
+  <producedTypes>
+    <objectType typeId="cbb32124-2c65-4fcf-92f4-99cbc2483eac" valueTypeId="b8470f83-9e84-4f18-ba86-5fb2e29d0403"/>
+    <refType typeId="3eefe004-b0b0-4a95-92ca-82e8b22efc7b" valueTypeId="677ea29f-26e1-42b5-af59-88a91679eab6"/>
+    <selectionType typeId="ed7eddd4-b2a9-4900-ade5-449c3e77a418" valueTypeId="cfdae535-8807-4eba-89f9-1f070cb5b0de"/>
+    <listType typeId="a1499f0e-bba0-4e8d-9921-3433c6c148ef" valueTypeId="726c70bb-f630-41bb-bcec-e484f2d61bc0"/>
+    <managerType typeId="0b3315e8-4238-46d6-b932-affb892c8ca9" valueTypeId="201b6dca-0704-4bf0-bb32-5d70cab4dc72"/>
+  </producedTypes>
+  <name>ИздателиЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Издатели ЭП</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ИздателиЭП.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ИздателиЭП.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
