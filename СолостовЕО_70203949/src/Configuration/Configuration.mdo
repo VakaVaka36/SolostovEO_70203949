@@ -38,4 +38,8 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.ГосОрганы</catalogs>
+  <catalogs>Catalog.МЧД</catalogs>
+  <catalogs>Catalog.Организация</catalogs>
+  <enums>Enum.СтатусыМЧДиЭП</enums>
 </mdclass:Configuration>

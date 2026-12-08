@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="70c6e02b-347e-40c8-a1a9-14a4749b329b">
+  <producedTypes>
+    <objectType typeId="e0c25607-9cba-46c4-9df1-7dc6e8f08396" valueTypeId="6e211840-6763-48ad-afa1-c7add74ea854"/>
+    <refType typeId="486bcb6d-2e55-4dac-bfe4-ed98dd902756" valueTypeId="c3cdfa85-7982-4b5b-a6ef-bdaf5e28853f"/>
+    <selectionType typeId="0ec9689e-cf98-47d6-8a3c-4f3cd52a0935" valueTypeId="7160fa76-a97d-4f1a-a07d-7bf334092799"/>
+    <listType typeId="ea9052ab-4318-444e-96a0-eacd975ca5ec" valueTypeId="4c4f465b-5d6a-4d5c-ae25-61ea7d9e2133"/>
+    <managerType typeId="c79c4ae3-a315-451a-8c39-9a62c0c1930e" valueTypeId="613293d1-7c77-4736-b411-13a47bf1d46f"/>
+  </producedTypes>
+  <name>МЧД</name>
+  <synonym>
+    <key>ru</key>
+    <value>МЧД</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.МЧД.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.МЧД.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="689427a4-fb51-4bb8-908e-5541b86a07eb">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6f5b97b8-a69b-4fd0-802b-c48022edacb3">
+    <name>ДействуетС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действует С</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="20129764-c132-4089-9be6-02a9a91aa6c4">
+    <name>ДействуетДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>до</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d0ba41f1-33bc-40ca-880e-fcf726e533fb">
+    <name>Доверитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доверитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организация</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1f2b8d3a-aa27-4874-ac30-999b8eb715bf">
+    <name>ЛицоВыдавшееДоверенность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лицо выдавшее доверенность</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d31bd58a-e795-4e85-9805-1e3d5d8f48be">
+    <name>Представитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представитель</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b48016fe-69b8-4e06-8232-1f100f0ed54b">
+    <name>НазначениеМЧД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Назначение МЧД</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c43100dd-5f88-423b-8078-2e0047731d99">
+    <name>СтатусМЧД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус МЧД</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыМЧДиЭП</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

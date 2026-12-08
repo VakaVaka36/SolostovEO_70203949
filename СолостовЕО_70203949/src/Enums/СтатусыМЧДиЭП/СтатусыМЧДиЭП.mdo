@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0b05b275-4e66-40e2-a1e6-0cf3ffc69b8d">
+  <producedTypes>
+    <refType typeId="7c9fa873-db1b-4cf8-b84b-215d97413920" valueTypeId="df0973d1-0cce-43b4-a698-6812dc5513ba"/>
+    <listType typeId="82e9f1c9-9b5a-49fa-b286-4e87d1023774" valueTypeId="be10b294-c4f7-4ba3-b721-c17fec9275b3"/>
+    <managerType typeId="cf3d8ddb-1985-4f14-b544-67d8364f3a5b" valueTypeId="cf565468-5616-408c-82f3-3be70887c279"/>
+  </producedTypes>
+  <name>СтатусыМЧДиЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы МЧД и ЭП</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4bfd3424-cd1c-43f2-8612-3c81a0f9ee48">
+    <name>Действительна</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действительна</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4540acb9-e3d9-4c23-aeda-961e9e2f52e7">
+    <name>Отозвана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отозвана</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3389c7c9-9a9f-447b-a2d8-b54b3dc33387">
+    <name>Истекла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Истекла</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
