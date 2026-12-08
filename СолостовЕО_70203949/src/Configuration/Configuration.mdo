@@ -44,5 +44,7 @@
   <catalogs>Catalog.Организация</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
   <catalogs>Catalog.ЭлектронныеПодписи</catalogs>
+  <documents>Document.ЗаявкиМЧД</documents>
+  <documents>Document.ЗаявкиЭП</documents>
   <enums>Enum.СтатусыМЧДиЭП</enums>
 </mdclass:Configuration>

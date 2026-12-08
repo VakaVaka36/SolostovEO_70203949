@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a264bd1-0009-41d9-b721-30844e5c185d">
+  <producedTypes>
+    <objectType typeId="a51d9f45-8f87-4cb7-8b0f-2d9b8b34318a" valueTypeId="3d594e49-5f6b-4858-8292-b8f08e79d874"/>
+    <refType typeId="3af5ecfa-b04c-4ad4-8341-2bbd7e199d90" valueTypeId="0313b993-9bfc-4aa5-ac97-190bc8288f18"/>
+    <selectionType typeId="75a413de-6002-4010-b1d0-89043e990762" valueTypeId="dd28b377-1762-4836-8ac5-3316f3f7d718"/>
+    <listType typeId="b0866a6e-7888-47f6-bc0c-0a3309a2e7e6" valueTypeId="0fa31634-e663-4b31-8517-86c36140539e"/>
+    <managerType typeId="8b33a187-3519-4b18-a728-429737c71e1d" valueTypeId="82e736b6-14ed-4a9f-b089-9170688d47bb"/>
+  </producedTypes>
+  <name>ЗаявкиЭП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявки ЭП</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаявкиЭП.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="493ddc7c-ed2e-4535-84b9-96eb1f159ddc">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a09139c5-acac-4ca0-bb2d-fa448357179b">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организация</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="79510d89-c0cc-4b73-bc95-2f706cf9ba73">
+    <producedTypes>
+      <objectType typeId="b69b50c8-1333-462c-9feb-8f45a8156fce" valueTypeId="97aa48a7-d2db-4380-a4d5-9cdcd375d4ce"/>
+      <rowType typeId="0722eae7-aa16-4479-87e0-5ddedfe42686" valueTypeId="4335140f-7b8d-4d6f-a2cc-8abc922b24c8"/>
+    </producedTypes>
+    <name>ЗапросЭП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрос ЭП</value>
+    </synonym>
+    <attributes uuid="f4cea57e-c1c9-4587-a01a-83a2dc5b93a7">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Сотрудники</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8e2cb8e7-bec3-433a-ab9b-9cf898ccd465">
+      <name>Назначение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Назначение</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ГосОрганы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="475cf0d6-b4de-43a4-bf34-c7b50def953d">
+      <name>ДополнительныеПолномочия</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дополнительные полномочия</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="3b575c08-a548-4194-a50b-452e90bb46ad">
+      <name>Основание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Основание</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fa04fc5b-c756-4f11-aee3-42d7b13b875c">
+      <name>Действие</name>
+      <synonym>
+        <key>ru</key>
+        <value>Действие</value>
+      </synonym>
+      <type>
+        <types>ValueStorage</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
