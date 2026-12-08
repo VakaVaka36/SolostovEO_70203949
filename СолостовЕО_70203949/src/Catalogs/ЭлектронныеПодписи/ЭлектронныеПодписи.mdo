@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85ac28c1-996d-4f7f-8373-0df9c4cfe372">
+  <producedTypes>
+    <objectType typeId="17ea46e3-a909-4e5f-88b8-2ca12e1b90ed" valueTypeId="fe71317d-368a-46fe-be66-1ee1d308a9a0"/>
+    <refType typeId="f7ec2ba4-b4ad-4545-98ab-dcb9a840f3aa" valueTypeId="83854965-6aea-432c-befd-12142dd4230e"/>
+    <selectionType typeId="4c4cacfe-ec95-4702-ad2a-ae461c9b342a" valueTypeId="85636e62-6bf7-4e51-9bb1-841a64916bf4"/>
+    <listType typeId="46f7df8e-00f7-43db-981d-9e6dae349029" valueTypeId="fb57bc69-61e6-40f8-b178-fa65ea392cb7"/>
+    <managerType typeId="c8fd313c-abbc-4a79-bbb4-d3961ea919ce" valueTypeId="f18d853b-a82d-4e87-9b3e-6fd58988f38d"/>
+  </producedTypes>
+  <name>ЭлектронныеПодписи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронные подписи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЭлектронныеПодписи.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ЭлектронныеПодписи.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

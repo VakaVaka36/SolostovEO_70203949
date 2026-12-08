@@ -41,5 +41,7 @@
   <catalogs>Catalog.ГосОрганы</catalogs>
   <catalogs>Catalog.МЧД</catalogs>
   <catalogs>Catalog.Организация</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ЭлектронныеПодписи</catalogs>
   <enums>Enum.СтатусыМЧДиЭП</enums>
 </mdclass:Configuration>
