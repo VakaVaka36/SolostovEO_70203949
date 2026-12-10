@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d88bbeed-9a41-4a18-93cd-88df4d2d1424">
+  <producedTypes>
+    <refType typeId="d0f2cae9-df59-4026-95e5-a8724894f057" valueTypeId="18bf37ec-32e7-4065-83cc-c4b00f9221a7"/>
+    <listType typeId="71ebe768-be0a-43a5-8d87-144943d768ca" valueTypeId="faa11695-12fe-44a9-a2a7-625dca3c746e"/>
+    <managerType typeId="e255b5b9-7f60-4b34-a4b0-7f6aea7a41e6" valueTypeId="484bb7cd-738f-44d9-bf70-f47ac6f8f5b0"/>
+  </producedTypes>
+  <name>РезультатаПроверок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результата проверок</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6eda6a6d-5088-48c3-948f-03b51a94d76a">
+    <name>Соответствует</name>
+    <synonym>
+      <key>ru</key>
+      <value>Соответствует</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6650f98b-b1f7-4e39-bba5-82760296db7f">
+    <name>НеСоответствует</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не соответствует</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4863f251-ac1b-4d2f-9fc5-881f2f2f689d">
+    <name>ТребуетДоработки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требует доработки</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

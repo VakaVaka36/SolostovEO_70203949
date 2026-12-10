@@ -49,5 +49,6 @@
   <catalogs>Catalog.ЭлектронныеПодписи</catalogs>
   <documents>Document.ЗаявкиМЧД</documents>
   <documents>Document.ЗаявкиЭП</documents>
+  <enums>Enum.РезультатаПроверок</enums>
   <enums>Enum.СтатусыМЧДиЭП</enums>
 </mdclass:Configuration>
