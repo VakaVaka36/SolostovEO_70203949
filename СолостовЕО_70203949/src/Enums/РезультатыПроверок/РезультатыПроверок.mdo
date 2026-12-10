@@ -5,10 +5,10 @@
     <listType typeId="71ebe768-be0a-43a5-8d87-144943d768ca" valueTypeId="faa11695-12fe-44a9-a2a7-625dca3c746e"/>
     <managerType typeId="e255b5b9-7f60-4b34-a4b0-7f6aea7a41e6" valueTypeId="484bb7cd-738f-44d9-bf70-f47ac6f8f5b0"/>
   </producedTypes>
-  <name>РезультатаПроверок</name>
+  <name>РезультатыПроверок</name>
   <synonym>
     <key>ru</key>
-    <value>Результата проверок</value>
+    <value>Результаты проверок</value>
   </synonym>
   <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>

@@ -46,9 +46,12 @@
   <catalogs>Catalog.МЧД</catalogs>
   <catalogs>Catalog.Организация</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ТипыИнцидентовИБ</catalogs>
   <catalogs>Catalog.ЭлектронныеПодписи</catalogs>
   <documents>Document.ЗаявкиМЧД</documents>
   <documents>Document.ЗаявкиЭП</documents>
-  <enums>Enum.РезультатаПроверок</enums>
+  <documents>Document.РегистрацияИнцидентаИБ</documents>
+  <enums>Enum.ИсточникиОбнаруженияИнцидента</enums>
+  <enums>Enum.РезультатыПроверок</enums>
   <enums>Enum.СтатусыМЧДиЭП</enums>
 </mdclass:Configuration>

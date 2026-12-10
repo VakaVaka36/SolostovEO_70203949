@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e6d33be-f7c0-4f74-ae1d-5399654af75f">
+  <producedTypes>
+    <objectType typeId="d8bcad10-57ed-42dd-9b46-4b394a849e8c" valueTypeId="1e18ff19-127b-42eb-968c-e9289cf075bd"/>
+    <refType typeId="8a46837b-bbf3-4857-9c62-f942fd30b7f9" valueTypeId="6e7f3044-9fab-4947-880e-be6bb9993457"/>
+    <selectionType typeId="38c73603-81b7-45a7-809c-7a132b2b2fe7" valueTypeId="9c8b7ceb-7593-4f0c-8972-518cba084d63"/>
+    <listType typeId="270c89cd-64cc-44bf-9c12-3c20373d27a4" valueTypeId="d224610d-9b4e-4725-b255-e77fb6f27a89"/>
+    <managerType typeId="d6dc9d65-45c9-4f22-b0e2-632b56361eb0" valueTypeId="ad5edf79-209e-4a03-bd08-d248f3e6f09d"/>
+  </producedTypes>
+  <name>ТипыИнцидентовИБ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы инцидентов ИБ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТипыИнцидентовИБ.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ТипыИнцидентовИБ.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
